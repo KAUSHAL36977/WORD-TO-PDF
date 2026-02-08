@@ -1,0 +1,29 @@
+{
+  "name": "docx2pdf",
+  "version": "1.0.0",
+  "description": "Convert DOCX files to PDF using LibreOffice headless mode",
+  "main": "src/cli.js",
+  "bin": {
+    "docx2pdf": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node -e \"require('./src/utils'); require('./src/logger'); require('./src/fileScanner'); require('./src/converter'); console.log('OK');\""
+  },
+  "keywords": [
+    "docx",
+    "pdf",
+    "libreoffice",
+    "convert",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  },
+  "dependencies": {
+    "commander": "^11.1.0",
+    "fs-extra": "^11.2.0"
+  }
+}
